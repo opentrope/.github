@@ -1,0 +1,81 @@
+name: Bug Report
+description: Report a bug in OpenTrope CLI/TUI, provider gateway, MVU state engine, writing workflow, or documentation.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug! For SillyTavern card, Lorebook, or preset compatibility issues, please use the **Card / Preset Compatibility Report** template instead.
+        Never paste private API keys or copyrighted prose into public issues.
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected Component
+      options:
+        - CLI / TUI (`opentrope` / `otr`)
+        - Provider & Custom Base URL Gateway
+        - Tavern Compatibility (`packages/tavern-compat`)
+        - MVU State & Snapshots (`packages/story-state`)
+        - Writing Workflow & Skills (`packages/story-core`)
+        - Portal & Documentation (`opentrope.com`)
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Working Mode
+      options:
+        - plan
+        - write
+        - tavern
+        - CLI / Setup
+        - N/A
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What Happened?
+      description: Describe the unexpected behavior clearly and concisely.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      description: Minimal commands, config snippets (with secrets redacted), or synthetic steps to reproduce.
+      placeholder: |
+        1. Run `otr` in a fresh workspace
+        2. Switch to `write` mode
+        3. Observe error...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen instead?
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: |
+        - OpenTrope version / commit:
+        - OS (macOS / Linux / Windows):
+        - Bun / Node version:
+        - Provider & model slot (`main` / `planner` / `logistics`):
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs or Stack Trace
+      description: Paste relevant console output with API keys and private tokens redacted.
+      render: shell

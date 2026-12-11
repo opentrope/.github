@@ -1,0 +1,72 @@
+name: Card / Preset Compatibility Report
+description: Report a parsing, World Info triggering, Preset assembly, Regex, EJS, or chat-import discrepancy with SillyTavern assets.
+title: "[Compat]: "
+labels: ["tavern-compat", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for discrepancies involving **CCv2/CCv3 character cards**, **World/Ensemble Host Cards**, **Lorebooks**, **Chat Completion Presets**, **Regex / Macros / EJS**, or **SillyTavern chat exports (`.jsonl`/`.txt`)**.
+
+        > **Copyright & Privacy Notice**: Do **not** upload full copyrighted character cards, third-party commercial presets, or private API keys. Provide a minimal sanitized or synthetic JSON fixture reproducing the issue.
+
+  - type: dropdown
+    id: asset_type
+    attributes:
+      label: Asset Type
+      options:
+        - CCv2 / CCv3 Single Character Card (PNG / JSON)
+        - World / Ensemble Host Card (multi-character character_book)
+        - World Info / Lorebook (keys, selectiveLogic, recursion, order, budget)
+        - Chat Completion Preset (PromptManager, prompt_order, overlay, sampling)
+        - Regex Script / Macro / `{{xbgetvar::...}}`
+        - World Info EJS / QuickJS WASM Sandbox / `tavern_helper` hook
+        - SillyTavern Chat Export (`.jsonl` / `.txt` import)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode Where Issue Occurs
+      options:
+        - tavern
+        - write (with Write Overlay / Stream-to-Disk)
+        - plan
+        - Import / Export CLI
+    validations:
+      required: true
+
+  - type: input
+    id: target_model
+    attributes:
+      label: Target Provider & Model
+      description: Optional — especially useful for `squash_system_messages`, temperature, or trailing `assistant` prefill issues.
+      placeholder: "e.g., newapi / gemini-2.5-pro or zhipu-coding / glm-4.7"
+
+  - type: textarea
+    id: expected_vs_actual
+    attributes:
+      label: SillyTavern Behavior vs. OpenTrope Behavior
+      description: Explain how SillyTavern handles this asset and how OpenTrope currently differs.
+    validations:
+      required: true
+
+  - type: textarea
+    id: minimal_fixture
+    attributes:
+      label: Minimal Sanitized / Synthetic JSON Fixture
+      description: Paste a minimal anonymized JSON snippet (e.g., 1-2 Lorebook entries or preset prompt nodes) that reproduces the issue.
+      render: json
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: compliance_check
+    attributes:
+      label: Compliance & Hygiene Checklist
+      options:
+        - label: I have removed all private API keys and secrets.
+          required: true
+        - label: I have stripped copyrighted third-party prose and attached only a minimal sanitized or synthetic reproduction.
+          required: true

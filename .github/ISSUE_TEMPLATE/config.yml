@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: OpenTrope Documentation (EN / 简体中文)
+    url: https://opentrope.com/
+    about: Browse official guides, provider configuration, SillyTavern compatibility docs, and architecture references.
+  - name: Security Advisories
+    url: https://github.com/opentrope/.github/blob/main/SECURITY.md
+    about: Report sandbox escapes, remote script loading bugs, or credential leaks privately.

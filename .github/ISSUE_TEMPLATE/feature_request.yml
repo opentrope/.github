@@ -1,0 +1,42 @@
+name: Feature Request
+description: Propose a new capability, provider template, writing skill, or workflow improvement for OpenTrope.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Target Area
+      options:
+        - Three-Mode Studio (`plan` / `write` / `tavern`)
+        - Provider Gateway & Model Slots
+        - Tavern Compatibility (Cards / Lorebooks / Presets / Sandbox)
+        - MVU Variable Tree & Summaries
+        - Writing Skills, Genre Packs & Subagents
+        - Book-to-Tavern / Chat Import Flywheel
+        - Desktop Workbench (Phase 2)
+        - Documentation (`opentrope.com`)
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Motivation
+      description: Describe the author or RP creator pain point this feature addresses.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe your ideal CLI/TUI workflow, config schema, or API behavior.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any workarounds or alternative designs you considered.
