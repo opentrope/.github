@@ -26,7 +26,7 @@ OpenTrope is distributed under a unified **GNU AGPL-3.0-only** license. To keep 
 
 ### Main Monorepo (`opentrope/opentrope`)
 
-Requires **Bun `1.4.4`** (pinned in root `package.json`). The default branch is `main`; `dev` is an untouched upstream mirror — always branch from and target `main`.
+Requires **Bun `1.4.4`** (pinned in root `package.json`). The default branch is `main` — always branch from and target `main`.
 
 ```bash
 bun install
