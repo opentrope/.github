@@ -19,7 +19,7 @@ body:
         - Tavern Compatibility (`packages/tavern-compat`)
         - MVU State & Snapshots (`packages/story-state`)
         - Writing Workflow & Skills (`packages/story-core`)
-        - Portal & Documentation (`opentrope.com`)
+        - Documentation & Repo Metadata
         - Other
     validations:
       required: true

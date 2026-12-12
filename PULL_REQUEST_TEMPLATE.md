@@ -7,7 +7,7 @@
 - [ ] **Story & Native TUI** (`packages/story-state`, `packages/story-core`, `packages/tui-story`)
 - [ ] **Tavern Compatibility** (`packages/tavern-compat`)
 - [ ] **Upstream-Trackable Base** (`packages/schema`, `packages/core`, `packages/cli`, `packages/tui`, `packages/app`)
-- [ ] **Site / Documentation** (`opentrope-site`, EN & ZH)
+- [ ] **Documentation** (`README.md`, `README.zh.md`, `AGENTS.md`, `CHANGELOG.md`)
 - [ ] **Org / Governance** (`opentrope/.github`)
 
 ## Verification
@@ -22,4 +22,4 @@
 - [ ] Changes preserve upstream MIT/AGPL-3.0 notices where applicable and keep clean modular package boundaries.
 - [ ] Clean-room rule upheld (no source code copied from unlicensed third-party repositories).
 - [ ] Zero third-party copyrighted cards, novel excerpts, proprietary presets, or API credentials included in diffs or test fixtures.
-- [ ] Bilingual documentation (EN `/` and ZH `/zh/`) updated if user-facing behavior or configuration changed.
+- [ ] Bilingual documentation (`README.md` and `README.zh.md`) updated if user-facing behavior or configuration changed.

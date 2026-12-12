@@ -26,20 +26,18 @@ OpenTrope is distributed under a unified **GNU AGPL-3.0-only** license. To keep 
 
 ### Main Monorepo (`opentrope/opentrope`)
 
+Requires **Bun `1.4.4`** (pinned in root `package.json`). The default branch is `main`; `dev` is an untouched upstream mirror — always branch from and target `main`.
+
 ```bash
 bun install
-bun test
+# Tests are guarded at repo root; run them from package directories:
+(cd packages/story-core && bun test)
+bun run test:e2e
 ```
 
-### Website & Documentation (`opentrope/opentrope-site`)
+See [`AGENTS.md`](https://github.com/opentrope/opentrope/blob/main/AGENTS.md) in `opentrope/opentrope` for the full package layout, upstream sync model, style guide, and verification commands.
 
-```bash
-npm install
-npm run dev      # Local Astro + Starlight dev server
-npm run build    # Production static build + RSS/Atom/LLMs/Sitemap generation
-```
-
-When updating documentation in `opentrope-site`, keep **English (`/`)** and **Simplified Chinese (`/zh/`)** pages synchronized so bilingual routes and `hreflang` alternates stay balanced.
+When updating user-facing documentation, keep **English (`README.md`)** and **Simplified Chinese (`README.zh.md`)** synchronized.
 
 ---
 
@@ -48,7 +46,7 @@ When updating documentation in `opentrope-site`, keep **English (`/`)** and **Si
 Before opening a pull request, please verify:
 
 - [ ] Changes respect modular package boundaries, upstream attributions, and clean-room rules.
-- [ ] Unit tests are added or updated and pass locally (`bun test` or `npm run build`).
+- [ ] Unit tests are added or updated and pass locally (run from affected package directories, plus `bun run test:e2e` for cross-package changes).
 - [ ] No real user cards, third-party preset text, or credentials appear in diffs or test fixtures.
 - [ ] New CLI flags, config keys (`opentrope.jsonc`), or macro behaviors are documented in both EN and ZH where relevant.
 - [ ] Commit messages are concise, imperative, and scoped (e.g. `feat(tavern-compat): support negative insertion_order sorting`).

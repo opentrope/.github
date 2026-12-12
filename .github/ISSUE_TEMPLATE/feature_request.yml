@@ -15,7 +15,7 @@ body:
         - Writing Skills, Genre Packs & Subagents
         - Book-to-Tavern / Chat Import Flywheel
         - Desktop Workbench (Phase 2)
-        - Documentation (`opentrope.com`)
+        - Documentation
     validations:
       required: true
 
