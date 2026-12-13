@@ -12,7 +12,7 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/opentrope/opentrope/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/opentrope/opentrope/actions/workflows/ci.yml)
 [![License: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-4f46e5.svg?style=flat-square)](https://github.com/opentrope/opentrope/blob/main/LICENSE)
 
-[Repository](https://github.com/opentrope/opentrope) · [English README](https://github.com/opentrope/opentrope/blob/main/README.md) · [简体中文](https://github.com/opentrope/opentrope/blob/main/README.zh.md) · [Contributor & Agent Guide](https://github.com/opentrope/opentrope/blob/main/AGENTS.md) · [Changelog](https://github.com/opentrope/opentrope/blob/main/CHANGELOG.md) · [Contributing](https://github.com/opentrope/.github/blob/main/CONTRIBUTING.md)
+[Documentation (opentrope.com)](https://opentrope.com) · [Repository](https://github.com/opentrope/opentrope) · [English README](https://github.com/opentrope/opentrope/blob/main/README.md) · [简体中文](https://github.com/opentrope/opentrope/blob/main/README.zh.md) · [Contributor & Agent Guide](https://github.com/opentrope/opentrope/blob/main/AGENTS.md) · [Changelog](https://github.com/opentrope/opentrope/blob/main/CHANGELOG.md) · [Contributing](https://github.com/opentrope/.github/blob/main/CONTRIBUTING.md)
 
 </div>
 
@@ -46,6 +46,7 @@
 | Repository | Description | Links |
 | :--- | :--- | :--- |
 | **[`opentrope/opentrope`](https://github.com/opentrope/opentrope)** | Main Bun + TypeScript monorepo containing the CLI/TUI runtime, Tavern compatibility engine, MVU state store, and writing skills. | [README](https://github.com/opentrope/opentrope/blob/main/README.md) · [简体中文](https://github.com/opentrope/opentrope/blob/main/README.zh.md) · [Changelog](https://github.com/opentrope/opentrope/blob/main/CHANGELOG.md) |
+| **[`opentrope/opentrope-site`](https://github.com/opentrope/opentrope-site)** | Bilingual documentation portal & static config schema hosted at **[opentrope.com](https://opentrope.com)**. | [Website](https://opentrope.com) · [简体中文](https://opentrope.com/zh/) |
 | **[`opentrope/.github`](https://github.com/opentrope/.github)** | Organization profile, contribution guidelines, security policy, and community issue/PR templates. | [Contributing](https://github.com/opentrope/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/opentrope/.github/blob/main/SECURITY.md) |
 | `opentrope/opentrope-hub` *(Planned — Phase 3)* | Community registry for starter CCv3 cards, Lorebook templates, writing presets, and genre packs. | Planned |
 
@@ -58,7 +59,7 @@ npm i -g opentrope
 otr
 ```
 
-Primary documentation currently lives in the GitHub repositories (website & documentation at `opentrope.com` — coming soon):
+Documentation lives on **[opentrope.com](https://opentrope.com)** ([English](https://opentrope.com/guide/introduction/) · [简体中文](https://opentrope.com/zh/guide/introduction/)) alongside repository guides:
 
 - **[Overview, Installation & Features (English)](https://github.com/opentrope/opentrope/blob/main/README.md)**
 - **[项目介绍、安装与功能说明（简体中文）](https://github.com/opentrope/opentrope/blob/main/README.zh.md)**
